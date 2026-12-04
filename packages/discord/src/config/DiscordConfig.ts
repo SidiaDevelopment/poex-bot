@@ -9,7 +9,6 @@ export class DiscordConfig extends Config<IDiscordConfig> {
         discord: {
             intents: [
                 GatewayIntentBits.Guilds,
-                GatewayIntentBits.GuildMembers,
                 GatewayIntentBits.GuildModeration,
                 GatewayIntentBits.GuildEmojisAndStickers,
                 GatewayIntentBits.GuildIntegrations,
